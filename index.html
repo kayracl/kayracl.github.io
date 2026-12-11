@@ -1,0 +1,2505 @@
+<!DOCTYPE html>
+<html lang="tr"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwOTg3MTcxODA1Njc2ODA3NDg3MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzYzZGFlMWI5NWJlNGM2YmNfZ2lyZGFwX29sdXN0dXJ1Y3VsYXJfcG9ydGFsLmh0bWwtOTUwIn0sImV4cCI6MTc5Njk5NjMyOCwiaWF0IjoxNzk2OTkyNzI4LCJhbGciOiJSUzI1NiJ9.UY5Ies5Ptjy8pTigVDvsfN-O5Ks9XiELMTC4Y_7GybuRrgVzYu-5X-zT8JTsOBLoNpOrYWjlvNI7iB4MK4Liogj_9sXk9njcV_3YTVzKtvZ4xo6dkaRyXnvf33yxuBJLU6ceJsT8wd7yJ_F8Ymy6fiVnrcAXYHsQMzUIbPBda3mc-VsTjAZMfn8z3fsSuTeJEWh0y24HgyVP0QvnM2G-lHoGWBTQGElkkgo_MmhQ2xGUPuwkjn_iY4s88K6XNpQNufeApnO4kPq92sRRus_i9T82HC00lqvEeNBJ2XlhKjMRG6o8KFwzu5oOVjYt8t00kiznGFUgn7r_5Hz6yXyEnA","c_63dae1b95be4c6bc_girdap_olusturucular_portal.html-950")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3.8-flash","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025","gemini-3-flash-preview"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girdap Oluşturucular (VG) ve Aerodinamik Akış Kontrolü - İnteraktif Rapor &amp; Simülasyon</title>
+    <style>
+        /* ==========================================================================
+           1. TEMEL TASARIM DEĞİŞKENLERİ VE SIFIRLAMA (HARİCİ KÜTÜPHANE YOK)
+           ========================================================================== */
+        :root {
+            --bg-dark: #070d19;
+            --bg-panel: #0f172a;
+            --bg-card: #162033;
+            --bg-card-hover: #1e293b;
+            --border-color: #26354d;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --accent-blue: #38bdf8;
+            --accent-indigo: #818cf8;
+            --accent-amber: #fbbf24;
+            --accent-emerald: #34d399;
+            --accent-rose: #fb7185;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* ==========================================================================
+           2. ÜST MENÜ VE NAVİGASYON
+           ========================================================================== */
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(8px);
+        }
+
+        .header-inner {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0.75rem 1.25rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .brand-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #0284c7, #4f46e5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);
+            flex-shrink: 0;
+        }
+
+        .brand h1 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            color: #ffffff;
+        }
+
+        .brand p {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            background: #090f1d;
+            padding: 0.3rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .nav-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 0.45rem 0.85rem;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .nav-btn:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-btn.active {
+            background: #0284c7;
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(2, 132, 199, 0.4);
+        }
+
+        .btn-download {
+            background: linear-gradient(135deg, #059669, #10b981);
+            color: #ffffff;
+            border: none;
+            padding: 0.5rem 0.95rem;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+            transition: transform 0.15s ease;
+        }
+
+        .btn-download:active {
+            transform: scale(0.96);
+        }
+
+        /* ==========================================================================
+           3. ANA DÜZEN VE KART BİLEŞENLERİ
+           ========================================================================== */
+        main {
+            max-width: 1320px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem 3rem;
+            flex: 1;
+        }
+
+        .section-view {
+            display: none;
+            animation: fadeIn 0.25s ease;
+        }
+
+        .section-view.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.25rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.25rem;
+        }
+
+        .grid-sim {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid-2 { grid-template-columns: repeat(2, 1fr); }
+            .grid-3 { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-sim { grid-template-columns: 360px 1fr; }
+        }
+
+        .card {
+            background: var(--bg-panel);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.25rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.75rem;
+            margin-bottom: 1rem;
+            gap: 0.5rem;
+        }
+
+        .badge {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            padding: 0.2rem 0.55rem;
+            border-radius: 6px;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent-blue);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+
+        .badge-amber {
+            background: rgba(251, 191, 36, 0.15);
+            color: var(--accent-amber);
+            border-color: rgba(251, 191, 36, 0.3);
+        }
+
+        .badge-emerald {
+            background: rgba(52, 211, 153, 0.15);
+            color: var(--accent-emerald);
+            border-color: rgba(52, 211, 153, 0.3);
+        }
+
+        h2.section-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+            color: #ffffff;
+        }
+
+        p.section-desc {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* ==========================================================================
+           4. KONTROL ELEMANLARI (BUTONLAR & SLIDERLAR)
+           ========================================================================== */
+        .control-group {
+            margin-bottom: 1.1rem;
+        }
+
+        .control-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #cbd5e1;
+            margin-bottom: 0.45rem;
+        }
+
+        .btn-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem;
+        }
+
+        .btn-group-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.45rem;
+        }
+
+        .opt-btn {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            padding: 0.55rem 0.5rem;
+            border-radius: 10px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.15s ease;
+        }
+
+        .opt-btn:hover {
+            border-color: #475569;
+            color: #ffffff;
+        }
+
+        .opt-btn.active {
+            background: rgba(56, 189, 248, 0.18);
+            border-color: var(--accent-blue);
+            color: #e0f2fe;
+        }
+
+        .opt-btn.active-amber {
+            background: rgba(251, 191, 36, 0.18);
+            border-color: var(--accent-amber);
+            color: #fef3c7;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            accent-color: var(--accent-blue);
+            cursor: pointer;
+            height: 6px;
+            background: #1e293b;
+            border-radius: 4px;
+        }
+
+        /* ==========================================================================
+           5. TELEMETRİ KUTULARI VE CANVAS ALANLARI
+           ========================================================================== */
+        .kpi-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .kpi-row { grid-template-columns: repeat(4, 1fr); }
+        }
+
+        .kpi-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 0.8rem;
+        }
+
+        .kpi-title {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+        }
+
+        .kpi-val {
+            font-family: var(--font-mono);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-top: 0.15rem;
+        }
+
+        .kpi-sub {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            margin-top: 0.15rem;
+        }
+
+        .canvas-box {
+            position: relative;
+            width: 100%;
+            height: 360px;
+            background: #060b16;
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .insight-banner {
+            margin-top: 1rem;
+            padding: 0.85rem 1rem;
+            border-radius: 12px;
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            font-size: 0.82rem;
+            color: #bae6fd;
+        }
+
+        .insight-banner.warning {
+            background: rgba(244, 63, 94, 0.12);
+            border-color: rgba(244, 63, 94, 0.35);
+            color: #fecdd3;
+        }
+
+        /* ==========================================================================
+           6. TABLOLAR, ZİHİN HARİTASI VE SVG ŞEMALAR
+           ========================================================================== */
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 0.75rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.8rem;
+        }
+
+        th, td {
+            padding: 0.65rem 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        tr:hover td {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .mindmap-tree {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .mm-branch {
+            background: var(--bg-card);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 10px;
+            padding: 1rem;
+        }
+
+        .mm-branch h4 {
+            font-size: 0.92rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .mm-nodes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .mm-chip {
+            background: #0b1221;
+            border: 1px solid var(--border-color);
+            padding: 0.35rem 0.65rem;
+            border-radius: 8px;
+            font-size: 0.76rem;
+            color: #cbd5e1;
+        }
+
+        /* ==========================================================================
+           7. MİNİ OYUN (ÇEVRİMDIŞI DOKUNMATİK / KLAVYE - KAMERA/VERİ İSTEMEZ)
+           ========================================================================== */
+        .game-controls-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-top: 0.85rem;
+            padding: 0.75rem;
+            background: var(--bg-card);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-action {
+            background: linear-gradient(135deg, #d97706, #ea580c);
+            color: #ffffff;
+            border: none;
+            padding: 0.6rem 1.1rem;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+        }
+
+        .btn-action:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+
+        footer {
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-panel);
+            padding: 1rem 1.25rem;
+            text-align: center;
+            font-size: 0.76rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ÜST BAŞLIK VE NAVİGASYON -->
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <div class="brand-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h1>Girdap Oluşturucular (VG) &amp; Akış Kontrolü</h1>
+                    <p>Deneysel, Sayısal ve Görsel Sentez Platformu (Tamamen Çevrimdışı)</p>
+                </div>
+            </div>
+
+            <nav class="nav-tabs" role="tablist">
+                <button class="nav-btn active" onclick="switchView('overview', this)">1. Temeller &amp; Zihin Haritası</button>
+                <button class="nav-btn" onclick="switchView('naca', this)">2. NACA 63 Serisi (Re=320k)</button>
+                <button class="nav-btn" onclick="switchView('eppler', this)">3. Eppler 387 (Re=300k)</button>
+                <button class="nav-btn" onclick="switchView('supersonic', this)">4. Süpersonik MVG (Mach 2.5)</button>
+                <button class="nav-btn" onclick="switchView('game', this)">5. Girdap Kanat Simülasyon Oyunu</button>
+            </nav>
+
+            <button class="btn-download" onclick="downloadOfflineHTML()" title="Bu sayfayı tek dosya HTML olarak kaydet">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path>
+                </svg>
+                <span>HTML İndir</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ======================================================================
+             BÖLÜM 1: AERODİNAMİK TEMELLER, ŞEMATİK ŞEKİLLER VE ZİHİN HARİTASI
+             ====================================================================== -->
+        <section id="view-overview" class="section-view active">
+            <h2 class="section-title">Aerodinamik Kuvvetler ve Pasif Akış Kontrolü Sentezi</h2>
+            <p class="section-desc">
+                Ekli teknik raporlar, CFD akış görselleri ve zihin haritası verilerinden derlenen temel fiziksel ilkeler, kuvvet dengeleri ve araştırma bulguları.
+            </p>
+
+            <!-- 4 Temel Aerodinamik Kuvvet & Damla/Küt Cisim Karşılaştırma SVG Diyagramı -->
+            <div class="grid-2" style="margin-bottom: 1.25rem;">
+                <div class="card">
+                    <div class="card-header">
+                        <strong>Aerodinamik Temel İlkeler &amp; Sürükleme Karşılaştırması</strong>
+                        <span class="badge">Bernoulli &amp; Sınır Tabakası</span>
+                    </div>
+                    <!-- Vektörel İllüstrasyon: Küt Cisim vs Kanat Profili -->
+                    <svg viewBox="0 0 540 230" width="100%" height="auto" style="background:#080e1a; border-radius:12px; border:1px solid #1e293b;">
+                        <!-- Başlıklar -->
+                        <text x="20" y="24" fill="#94a3b8" font-size="11" font-family="monospace">A) KÜT CİSİM (Yüksek Sürükleme &amp; Geniş İz)</text>
+                        <text x="285" y="24" fill="#38bdf8" font-size="11" font-family="monospace">B) KANAT PROFİLİ + VG (Düşük Sürükleme)</text>
+                        <line x1="270" y1="12" x2="270" y2="218" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4 4"></line>
+
+                        <!-- Sol: Küt Cisim -->
+                        <rect x="75" y="85" width="55" height="55" rx="6" fill="#334155" stroke="#94a3b8" stroke-width="2"></rect>
+                        <path d="M 15 95 Q 50 95, 75 82 T 155 68 T 215 80" fill="none" stroke="#38bdf8" stroke-width="1.8"></path>
+                        <path d="M 15 130 Q 50 130, 75 143 T 155 157 T 215 145" fill="none" stroke="#38bdf8" stroke-width="1.8"></path>
+                        <!-- Türbülanslı Ayrılma Girdapları -->
+                        <path d="M 140 100 C 165 85, 175 115, 150 112 C 135 110, 145 92, 162 98" fill="none" stroke="#fb7185" stroke-width="1.8"></path>
+                        <path d="M 145 128 C 170 140, 180 115, 155 118" fill="none" stroke="#fb7185" stroke-width="1.8"></path>
+                        <text x="65" y="185" fill="#fb7185" font-size="11">Erken Ayrılma &amp; Basınç Direnci</text>
+
+                        <!-- Sağ: Kanat Profili + VG -->
+                        <path d="M 310 115 C 335 88, 395 88, 495 115 C 415 124, 345 125, 310 115 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"></path>
+                        <!-- VG Kanatçığı -->
+                        <polygon points="338,96 348,95 348,87" fill="#fbbf24"></polygon>
+                        <!-- Yapışık Akım Çizgileri -->
+                        <path d="M 285 95 C 330 75, 405 76, 515 106" fill="none" stroke="#38bdf8" stroke-width="1.8"></path>
+                        <path d="M 285 105 C 330 85, 405 86, 515 112" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-dasharray="5 3"></path>
+                        <path d="M 285 125 C 345 133, 415 132, 515 120" fill="none" stroke="#38bdf8" stroke-width="1.8"></path>
+                        <!-- Kuvvet Okları -->
+                        <line x1="395" y1="88" x2="395" y2="48" stroke="#34d399" stroke-width="2.5"></line>
+                        <polygon points="395,44 390,53 400,53" fill="#34d399"></polygon>
+                        <text x="405" y="56" fill="#34d399" font-size="11" font-weight="bold">Taşıma (Cl)</text>
+                        <text x="330" y="185" fill="#34d399" font-size="11">Alçak Basınç Üst Yüzey &amp; Gecikmiş Ayrılma</text>
+                    </svg>
+                    <p style="font-size:0.8rem; color:var(--text-muted); margin-top:0.75rem;">
+                        Rüzgar türbini kanatlarında maksimum teorik güç katsayısı <strong>Betz Limiti (%59,3)</strong> ile sınırlıdır. Pasif Girdap Oluşturucular (VG), sınır tabakasına dış akıştan yüksek enerjili momentum aktararak ayrılmayı geciktirir ve türbin güç üretimini artırır (Örn: ELKRAFT 1000 kW türbininde 800 kW'tan 1,0 MW'a artış).
+                    </p>
+                </div>
+
+                <!-- Zihin Haritası Yapısı (Ekli Mind Map Görselinden) -->
+                <div class="card">
+                    <div class="card-header">
+                        <strong>Araştırma Zihin Haritası (Hava Kanatlarında VG ve Akış Kontrolü)</strong>
+                        <span class="badge badge-emerald">4 Ana Eksen</span>
+                    </div>
+                    <div class="mindmap-tree">
+                        <div class="mm-branch" style="border-color: #38bdf8;">
+                            <h4>1. Temel Kavramlar ve Pasif Akış Kontrolü</h4>
+                            <div class="mm-nodes">
+                                <span class="mm-chip">Harici Enerji Harcamaz</span>
+                                <span class="mm-chip">Düşük Bakım Maliyeti</span>
+                                <span class="mm-chip">Yüzeye Dik Mikro Kanatçıklar</span>
+                                <span class="mm-chip">Sınır Tabakasına Momentum Transferi</span>
+                            </div>
+                        </div>
+                        <div class="mm-branch" style="border-color: #818cf8;">
+                            <h4>2. Deneysel Koşullar ve İncelenen Modeller</h4>
+                            <div class="mm-nodes">
+                                <span class="mm-chip">USP Tüneli: U = 20 m/s, Re = 320.000</span>
+                                <span class="mm-chip">UNLP Tüneli: Tu = %3,691, Re = 300.000</span>
+                                <span class="mm-chip">LES Sayısal: Mach 2,5, Re = 5760</span>
+                                <span class="mm-chip">NACA 63-215 / 63-415 / 63-430 &amp; Eppler 387</span>
+                            </div>
+                        </div>
+                        <div class="mm-branch" style="border-color: #fbbf24;">
+                            <h4>3. Girdap Oluşturucu Konfigürasyonları</h4>
+                            <div class="mm-nodes">
+                                <span class="mm-chip">Zıt Yönlü Dönen (Counter-Rotating) Çiftler</span>
+                                <span class="mm-chip">Eş Yönlü (Co-Rotating) Dizilim</span>
+                                <span class="mm-chip">Kord Konumu: %10 ve %20c</span>
+                                <span class="mm-chip">Boyut Ölçeği: Sınır Tabakası Kalınlığı (δ) Mertebesi</span>
+                            </div>
+                        </div>
+                        <div class="mm-branch" style="border-color: #34d399;">
+                            <h4>4. Aerodinamik Performans ve Kritik Bulgular</h4>
+                            <div class="mm-nodes">
+                                <span class="mm-chip">Orta Kalınlık (NACA 63-215): Cl,maks +0,11 Artış</span>
+                                <span class="mm-chip">Kalın Profil (NACA 63-430): %10c Yerleşimi Erken Stall Yapar</span>
+                                <span class="mm-chip">Eppler 387 (%20c, 10°): CL,maks +%19,8 Artış</span>
+                                <span class="mm-chip">Üç-MVG (Mach 2.5): Hairpin Girdapları &amp; Yüksek TKE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Çalışmanın Özet Karşılaştırma Kartları -->
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-header">
+                        <strong>Çalışma I: Rüzgar Türbini Profilleri</strong>
+                        <span class="badge">USP • Re = 320k</span>
+                    </div>
+                    <p style="font-size:0.82rem; color:#cbd5e1;">
+                        <strong>NACA 63-215</strong> profilinde %10 kord konumunda <code>H/kord = 0,012</code> dikdörtgen VG'ler ayrılmayı 13°'den 16,5°'ye erteler. Ancak <strong>%30 kalınlıktaki NACA 63-430</strong> profilinde emme tepe noktası daha geride olduğu için %10c konumundaki VG'ler ayrılmayı 17°'den 10°'ye öne çeker.
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <strong>Çalışma II: Türbülanslı Düşük Re Akışı</strong>
+                        <span class="badge badge-indigo" style="color:#a5b4fc; border-color:#4f46e5;">UNLP • Re = 300k</span>
+                    </div>
+                    <p style="font-size:0.82rem; color:#cbd5e1;">
+                        Modifiye <strong>Eppler 387</strong> profilinde üçgen VG'ler helisel girdaplar üreterek dış akışın profili daha kalın ve kambur algılamasını sağlar (Fowler flap etkisi). <code>%20c / 10°</code> açıda <strong>CL,maks = 1,51</strong> (+%19,8), <code>%20c / 0°</code> açıda ise maksimum verim <strong>Emaks = 10,68</strong> elde edilir.
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <strong>Çalışma III: Süpersonik Şok Kontrolü</strong>
+                        <span class="badge badge-amber">LES • Mach 2.5</span>
+                    </div>
+                    <p style="font-size:0.82rem; color:#cbd5e1;">
+                        Şok Dalgası-Sınır Tabakası Etkileşimini (SBLI) azaltmak için <strong>İki-MVG</strong> ve 3h memba tarafına ek eleman konulan <strong>Üç-MVG</strong> dizilimi Liutex yöntemiyle karşılaştırılmıştır. Üç-MVG düzeni üç boyutlu <em>saç tokası (hairpin)</em> girdapları üreterek Türbülans Kinetik Enerjisini (TKE) zirveye taşır.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             BÖLÜM 2: NACA 63 SERİSİ İNTERAKTİF RÜZGAR TÜNELİ SİMÜLASYONU
+             ====================================================================== -->
+        <section id="view-naca" class="section-view">
+            <h2 class="section-title">NACA 63 Serisi Rüzgar Türbini Profili Simülasyonu (Re = 320.000)</h2>
+            <p class="section-desc">
+                NACA 63-215 (%15 kalınlık) ve kalın NACA 63-430 (%30 kalınlık) profillerinde %10 kord konumundaki zıt yönlü dönen dikdörtgen VG'lerin sınır tabakası ayrılmasına etkisini test edin.
+            </p>
+
+            <div class="grid-sim">
+                <!-- Sol Kontrol Paneli -->
+                <div class="card">
+                    <div class="card-header">
+                        <strong>Deney Parametreleri</strong>
+                        <span class="badge">USP Tüneli (20 m/s)</span>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label"><span>Kanat Profili Modeli</span></div>
+                        <div class="btn-group-3">
+                            <button class="opt-btn" id="naca-p-215" onclick="setNacaProp('profile', '63-215', this)">NACA 63-215<br><small>%15 Kalınlık</small></button>
+                            <button class="opt-btn active" id="naca-p-415" onclick="setNacaProp('profile', '63-415', this)">NACA 63-415<br><small>%15 / %2.2 K.</small></button>
+                            <button class="opt-btn" id="naca-p-430" onclick="setNacaProp('profile', '63-430', this)">NACA 63-430<br><small>%30 Kalınlık</small></button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label"><span>VG Yükseklik Oranı (x/c = %10)</span></div>
+                        <div class="btn-group">
+                            <button class="opt-btn" onclick="setNacaProp('vg', 'clean', this)">Temiz (VG Yok)</button>
+                            <button class="opt-btn" onclick="setNacaProp('vg', '0.006', this)">H/c = 0,006 (1.5mm)</button>
+                            <button class="opt-btn active" onclick="setNacaProp('vg', '0.012', this)">H/c = 0,012 (3.0mm)</button>
+                            <button class="opt-btn" onclick="setNacaProp('vg', '0.024', this)">H/c = 0,024 (6.0mm)</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label">
+                            <span>Hücum Açısı (α)</span>
+                            <span id="lbl-naca-aoa" style="color:var(--accent-blue); font-family:var(--font-mono);">-2.0°</span>
+                        </div>
+                        <input type="range" id="rng-naca-aoa" min="-2" max="20" step="0.5" value="8" oninput="updateNaca()">
+                        <div style="display:flex; justify-content:space-between; font-size:0.68rem; color:var(--text-muted); margin-top:0.25rem; font-family:var(--font-mono);">
+                            <span>-2°</span><span>8° (Orta AoA)</span><span>14°</span><span>20°</span>
+                        </div>
+                    </div>
+
+                    <div id="naca-alert" class="insight-banner"><strong>USP Deneysel Sonuç:</strong> H/c = 0,012 ile maksimum taşıma artışı ve geniş stall marjı elde edildi.</div>
+                </div>
+
+                <!-- Sağ Görselleştirme Paneli -->
+                <div>
+                    <div class="kpi-row">
+                        <div class="kpi-box">
+                            <div class="kpi-title">Taşıma Katsayısı (Cl)</div>
+                            <div class="kpi-val" id="val-naca-cl">0.02</div>
+                            <div class="kpi-sub" id="sub-naca-clmax" style="color:var(--accent-emerald);">Cl,maks: 1.49</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Sürükleme Katsayısı (Cd)</div>
+                            <div class="kpi-val" id="val-naca-cd">0.020</div>
+                            <div class="kpi-sub" id="sub-naca-ld" style="color:var(--accent-blue);">Verim (Cl/Cd): 1.0</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Stall Açısı (α_stall)</div>
+                            <div class="kpi-val" id="val-naca-stall" style="color:var(--accent-amber);">17.0°</div>
+                            <div class="kpi-sub" id="sub-naca-status" style="color: var(--accent-emerald);">Akış Yapışık</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Sınır Tabakası (δ)</div>
+                            <div class="kpi-val">0.648 mm</div>
+                            <div class="kpi-sub" id="sub-naca-hd" style="color:var(--accent-indigo);">H/δ = 4.63</div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="padding:0.75rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem; font-size:0.75rem; color:var(--text-muted);">
+                            <span>Canlı Akış Çizgileri ve Zıt Yönlü Helisel Girdap Görselleştirmesi</span>
+                            <span><span style="color:#38bdf8;">●</span> Yapışık Akış &nbsp; <span style="color:#fbbf24;">●</span> Helisel Girdap &nbsp; <span style="color:#fb7185;">●</span> Ayrılma (Wake)</span>
+                        </div>
+                        <div class="canvas-box">
+                            <canvas id="cvs-naca" width="874" height="360"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             BÖLÜM 3: EPPLER 387 MODİFİYE TÜRBÜLANSLI AKIŞ SİMÜLASYONU
+             ====================================================================== -->
+        <section id="view-eppler" class="section-view">
+            <h2 class="section-title">Eppler 387 Modifiye Profili: Türbülanslı Akış &amp; Dolaşım Artışı (Re = 300.000)</h2>
+            <p class="section-desc">
+                UNLP sınır tabakası tünelinde (Tu = %3,691) üçgen VG'lerin %10 ve %20 kord konumları ile 0°, 10° ve 20° yerleşim açılarının dolaşım (Γ) ve aerodinamik verimliliğe etkisini inceleyin.
+            </p>
+
+            <div class="grid-sim">
+                <div class="card">
+                    <div class="card-header">
+                        <strong>Üçgen VG Konfigürasyonu</strong>
+                        <span class="badge">Tu = %3.691 • Re = 300k</span>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label"><span>Kord Üzerindeki Konum</span></div>
+                        <div class="btn-group-3">
+                            <button class="opt-btn" onclick="setEpplerProp('pos', 'clean', this)">Temiz Profil</button>
+                            <button class="opt-btn" onclick="setEpplerProp('pos', '10', this)">%10 Kord</button>
+                            <button class="opt-btn active" onclick="setEpplerProp('pos', '20', this)">%20 Kord</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group" id="ep-beta-wrap" style="opacity: 1; pointer-events: auto;">
+                        <div class="control-label"><span>VG Yerleşim Açısı (β)</span></div>
+                        <div class="btn-group-3">
+                            <button class="opt-btn" onclick="setEpplerProp('beta', '0', this)">0° (Maks Verim)</button>
+                            <button class="opt-btn active" onclick="setEpplerProp('beta', '10', this)">10° (Maks CL)</button>
+                            <button class="opt-btn" onclick="setEpplerProp('beta', '20', this)">20°</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label">
+                            <span>Kanat Hücum Açısı (α)</span>
+                            <span id="lbl-ep-aoa" style="color:var(--accent-indigo); font-family:var(--font-mono);">8.5°</span>
+                        </div>
+                        <input type="range" id="rng-ep-aoa" min="-3" max="19" step="0.5" value="10" oninput="updateEppler()">
+                    </div>
+
+                    <div id="ep-alert" class="insight-banner"><strong>Maksimum Taşıma (%19,8 Artış):</strong> %20 kord konumunda 10° insidans açılı üçgen VG'ler CL,maks değerini 1,51'e çıkarır. Yüksek türbülanslı akışta histerezis oluşmaz.</div>
+                </div>
+
+                <div>
+                    <div class="kpi-row">
+                        <div class="kpi-box">
+                            <div class="kpi-title">Taşıma Katsayısı (CL)</div>
+                            <div class="kpi-val" id="val-ep-cl">0.93</div>
+                            <div class="kpi-sub" id="sub-ep-clmax" style="color:var(--accent-emerald);">CL,maks: 1.51 (+%19.8)</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Aerodinamik Verim (E)</div>
+                            <div class="kpi-val" id="val-ep-eff" style="color:var(--accent-indigo);">8.28</div>
+                            <div class="kpi-sub" id="sub-ep-emaks" style="color:var(--text-muted);">Emaks: 9.68</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Sıfır Taşıma Açısı</div>
+                            <div class="kpi-val" id="val-ep-a0" style="color:var(--accent-amber);">-3.50°</div>
+                            <div class="kpi-sub" style="color:var(--text-muted);">Temiz: -2.00°</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Sıfır Taşıma Sürükleme</div>
+                            <div class="kpi-val" id="val-ep-cdo">0.0518</div>
+                            <div class="kpi-sub" style="color:var(--accent-emerald);">Histerezis: Yok</div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="padding:0.75rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem; font-size:0.75rem; color:var(--text-muted);">
+                            <span>Eppler 387 Türbülanslı Akış &amp; Görünür Kalınlık Artışı (Kesikli Zarf)</span>
+                            <span>Hız Ölçeği: U = 7.709 m/s</span>
+                        </div>
+                        <div class="canvas-box">
+                            <canvas id="cvs-eppler" width="874" height="360"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tam Veri Tablosu -->
+            <div class="card" style="margin-top:1.25rem;">
+                <div class="card-header">
+                    <strong>UNLP Rüzgar Tüneli Deneysel Sonuç Tablosu (Eppler 387 Modifiye)</strong>
+                    <span class="badge">500 Hz Wheatstone Terazisi</span>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Konfigürasyon</th>
+                                <th>Konum</th>
+                                <th>VG Açısı</th>
+                                <th>CL,maks</th>
+                                <th>Stall Açısı</th>
+                                <th>Cdo</th>
+                                <th>Maks Verimlilik (Emaks)</th>
+                                <th>α(CL=0)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Temiz Profil</td><td>-</td><td>-</td><td>1,26</td><td>17,75°</td><td>0,0475</td><td>10,24 (7°'de)</td><td>-2,00°</td></tr>
+                            <tr><td>VG - %10 Kord</td><td>%10 kord</td><td>0°</td><td>1,31 (+%4,0)</td><td>18,75°</td><td>0,0485</td><td>10,08 (10°'de)</td><td>-3,50°</td></tr>
+                            <tr><td>VG - %10 Kord</td><td>%10 kord</td><td>10°</td><td>1,34 (+%6,3)</td><td>17,00°</td><td>0,0581</td><td>9,76 (8°'de)</td><td>-3,25°</td></tr>
+                            <tr><td>VG - %10 Kord</td><td>%10 kord</td><td>20°</td><td>1,45 (+%15,0)</td><td>17,00°</td><td>0,0501</td><td>9,23 (6°'de)</td><td>-3,50°</td></tr>
+                            <tr><td><strong>VG - %20 Kord (En Verimli)</strong></td><td>%20 kord</td><td>0°</td><td>1,37 (+%8,7)</td><td>18,00°</td><td>0,0481</td><td style="color:var(--accent-emerald); font-weight:bold;">10,68 (8°'de)</td><td>-3,25°</td></tr>
+                            <tr><td><strong>VG - %20 Kord (Maks Taşıma)</strong></td><td>%20 kord</td><td>10°</td><td style="color:var(--accent-emerald); font-weight:bold;">1,51 (+%19,8)</td><td>17,75°</td><td>0,0518</td><td>9,68 (8°'de)</td><td>-3,50°</td></tr>
+                            <tr><td>VG - %20 Kord</td><td>%20 kord</td><td>20°</td><td>1,48 (+%17,4)</td><td>17,00°</td><td>0,0531</td><td>9,86 (7°'de)</td><td>-3,25°</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             BÖLÜM 4: SÜPERSONİK SINIR TABAKASI MVG ANALİZİ (MACH 2.5)
+             ====================================================================== -->
+        <section id="view-supersonic" class="section-view">
+            <h2 class="section-title">Süpersonik Sınır Tabakasında Mikro-Girdap Oluşturucular (Mach 2.5 • LES)</h2>
+            <p class="section-desc">
+                Eğik Şok Dalgası-Sınır Tabakası Etkileşimini (SBLI) hafifletmek için kullanılan Düzen A (Simetrik İki-MVG) ve Düzen B (Memba Ek Elemanlı Üç-MVG) yapılarını Liutex girdap tanımlama yöntemiyle karşılaştırın.
+            </p>
+
+            <div class="grid-sim">
+                <div class="card">
+                    <div class="card-header">
+                        <strong>LES &amp; Liutex Kontrolü</strong>
+                        <span class="badge badge-amber">Mach 2.5 • Re = 5760</span>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label"><span>MVG Dizilim Düzeni</span></div>
+                        <div class="btn-group">
+                            <button class="opt-btn active-amber" onclick="setSupersonicProp('mode', 'two', this)">Düzen A: İki-MVG<br><small>Simetrik Çiftler</small></button>
+                            <button class="opt-btn" onclick="setSupersonicProp('mode', 'three', this)">Düzen B: Üç-MVG<br><small>3h Memba + Hairpin</small></button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="control-label"><span>Gözlem Düzlemi</span></div>
+                        <div class="btn-group">
+                            <button class="opt-btn active-amber" onclick="setSupersonicProp('view', 'side', this)">Yan &amp; Eğik Şok (Y-Z)</button>
+                            <button class="opt-btn" onclick="setSupersonicProp('view', 'cross', this)">Kesit Düzlemi (Z = 18h)</button>
+                        </div>
+                    </div>
+
+                    <div id="sup-alert" class="insight-banner"><strong>İki-MVG Etkisi:</strong> Yan yana yerleştirilen iki MVG düzenli ve simetrik birincil girdap çiftleri üretir. Girdaplar arasında etkileşim zayıftır ve arkalarında daha kalın bir momentum sınır tabakası oluşur.</div>
+                </div>
+
+                <div>
+                    <div class="kpi-row">
+                        <div class="kpi-box">
+                            <div class="kpi-title">Girdap Morfolojisi</div>
+                            <div class="kpi-val" id="val-sup-morph" style="color:var(--accent-amber); font-size:1.05rem;">Simetrik Tüp Çiftleri</div>
+                            <div class="kpi-sub" style="color:var(--text-muted);">Liutex RS Ayrışımı</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Türbülans Kinetik En.</div>
+                            <div class="kpi-val" id="val-sup-tke" style="color:var(--accent-emerald); font-size:1.05rem;">Kademeli Yavaş Artış</div>
+                            <div class="kpi-sub" style="color:var(--text-muted);">Üstün Akış Karışımı</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Momentum Kaybı</div>
+                            <div class="kpi-val" id="val-sup-mom" style="color:var(--accent-blue); font-size:1.05rem;">Daha Kalın Tabaka</div>
+                            <div class="kpi-sub" style="color:var(--text-muted);">Giriş δ = 2h</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-title">Sayısal Yöntem</div>
+                            <div class="kpi-val" style="font-size:1.05rem;">5. Der. WENO</div>
+                            <div class="kpi-sub" style="color:var(--accent-indigo);">MILES / TVD RK3</div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="padding:0.75rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem; font-size:0.75rem; color:var(--text-muted);">
+                            <span id="lbl-sup-title">Düzen A (İki-MVG): Eğik Şok Dalgası &amp; Düzenli Zıt Yönlü Girdap Çiftleri</span>
+                            <span>Hız Skalası: <span style="color:#fb7185;">Mach 2.50</span> → <span style="color:#38bdf8;">Mach 0.50</span></span>
+                        </div>
+                        <div class="canvas-box">
+                            <canvas id="cvs-supersonic" width="874" height="360"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             BÖLÜM 5: ÇEVRİMDIŞI GİRDAP KANAT OYUNU (KİTAPHANESİZ & GİZLİLİK DOSTU)
+             ====================================================================== -->
+        <section id="view-game" class="section-view">
+            <h2 class="section-title">Girdap Kanat: Rüzgar Tüneli Akış Kontrolü Simülasyon Oyunu</h2>
+            <p class="section-desc">
+                Tamamen yerel ve gizlilik dostu (kamera veya kişisel veri erişimi gerektirmez): Fare, dokunmatik ekran veya klavye ok tuşlarıyla kanat profilini yönlendirin; yeşil <strong>Cl+</strong> halkalarını toplayıp <strong>Girdap Kalkanı (VG)</strong> ile şok dalgalarını yarın!
+            </p>
+
+            <div class="card">
+                <div class="kpi-row" style="margin-bottom:0.75rem;">
+                    <div class="kpi-box">
+                        <div class="kpi-title">Anlık Skor</div>
+                        <div class="kpi-val" id="game-score">625</div>
+                    </div>
+                    <div class="kpi-box">
+                        <div class="kpi-title">En Yüksek Skor</div>
+                        <div class="kpi-val" id="game-best" style="color:var(--accent-amber);">565</div>
+                    </div>
+                    <div class="kpi-box">
+                        <div class="kpi-title">VG Girdap Enerjisi</div>
+                        <div class="kpi-val" id="game-energy" style="color:var(--accent-emerald);">%87</div>
+                    </div>
+                    <div class="kpi-box">
+                        <div class="kpi-title">Akış Rejimi</div>
+                        <div class="kpi-val" id="game-regime" style="font-size: 1rem; color: var(--accent-emerald);">Aktif Uçuş</div>
+                    </div>
+                </div>
+
+                <div class="canvas-box" style="height:380px; touch-action:none;">
+                    <canvas id="cvs-game" width="1238" height="380"></canvas>
+                </div>
+
+                <div class="game-controls-bar">
+                    <div style="font-size:0.78rem; color:var(--text-muted);">
+                        <strong>Kontroller:</strong> Ekranda parmağınızı/farenizi yukarı-aşağı hareket ettirin (veya <kbd style="background:#1e293b; padding:2px 5px; border-radius:4px;">↑</kbd> <kbd style="background:#1e293b; padding:2px 5px; border-radius:4px;">↓</kbd> tuşları).
+                    </div>
+                    <div style="display:flex; gap:0.6rem;">
+                        <button class="btn-download" id="btn-game-start" onclick="startMiniGame()">Uçuşu Başlat / Yenile</button>
+                        <button class="btn-action" id="btn-game-vg" onclick="triggerMiniGameVG()">⚡ Girdap Kalkanı (Boşluk)</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Girdap Oluşturucuların Aerodinamik Performans ve Akış Kontrolü Üzerindeki Etkileri • Tamamen Bağımsız Tek Dosya HTML Uygulaması
+    </footer>
+
+    <!-- ==========================================================================
+         8. JAVASCRIPT SİMÜLASYON VE GÖRSELLEŞTİRME MOTORU (HARİCİ BAĞIMLILIK YOK)
+         ========================================================================== -->
+    <script>
+        // ----------------------------------------------------------------------
+        // DURUM VE DENEYSEL VERİ MODELLERİ
+        // ----------------------------------------------------------------------
+        const appState = {
+            view: 'overview',
+            naca: { profile: '63-215', vg: '0.012', aoa: 8.0 },
+            eppler: { pos: '20', beta: '10', aoa: 10.0 },
+            supersonic: { mode: 'three', view: 'side' }
+        };
+
+        const NACA_DB = {
+            '63-215': {
+                t: 0.15, m: 0.011,
+                vg: {
+                    'clean': { clMax: 1.27, stall: 13.0, cd0: 0.018, hd: 'Yok', msg: 'Temiz NACA 63-215 profilinde sınır tabakası ayrılması 13° hücum açısında başlar (Cl,maks = 1,27).' },
+                    '0.006': { clMax: 1.34, stall: 16.0, cd0: 0.017, hd: '2.31', msg: 'H/c = 0,006 (1,5 mm) ile ayrılma 16°\'ye ertelendi; 9°-17° arasında sürükleme azaldı ve Cl/Cd yükseldi.' },
+                    '0.012': { clMax: 1.38, stall: 16.5, cd0: 0.019, hd: '4.63', msg: 'H/c = 0,012 (3,0 mm) ile en yüksek taşıma katsayısına (Cl,maks = 1,38) ulaşıldı; laminar ayrılma baloncukları silindi.' },
+                    '0.024': { clMax: 1.27, stall: 13.5, cd0: 0.034, hd: '9.26', msg: 'H/c = 0,024 (6,0 mm) elemanlar sınır tabakasına göre çok büyük olduğundan yüksek sürükleme cezası oluştu.' }
+                }
+            },
+            '63-415': {
+                t: 0.15, m: 0.022,
+                vg: {
+                    'clean': { clMax: 1.36, stall: 13.5, cd0: 0.019, hd: 'Yok', msg: 'NACA 63-415 (%2,2 kamburluk) temiz yüzeyde 13,5° civarında sınır tabakası ayrılması yaşar.' },
+                    '0.006': { clMax: 1.44, stall: 16.5, cd0: 0.018, hd: '2.31', msg: 'H/c = 0,006 VG yerleşimi sınır tabakasını enerjilendirerek ayrılmayı 16,5°\'ye erteledi.' },
+                    '0.012': { clMax: 1.49, stall: 17.0, cd0: 0.020, hd: '4.63', msg: 'H/c = 0,012 ile maksimum taşıma artışı ve geniş stall marjı elde edildi.' },
+                    '0.024': { clMax: 1.35, stall: 14.0, cd0: 0.036, hd: '9.26', msg: 'Aşırı büyük VG yüksekliği parazit sürüklemeyi artırarak performansı sınırladı.' }
+                }
+            },
+            '63-430': {
+                t: 0.30, m: 0.017,
+                vg: {
+                    'clean': { clMax: 1.18, stall: 17.0, cd0: 0.032, hd: 'Yok', msg: '%30 kalınlıktaki NACA 63-430 temiz profilde akış ayrılması 17°\'de gerçekleşir.' },
+                    '0.006': { clMax: 0.96, stall: 10.0, cd0: 0.055, hd: '2.31', msg: 'DİKKAT: Kalın profilde emme tepe noktası %10 kordun gerisinde kaldığından, %10c VG yerleşimi ayrılmayı 17°\'den 10°\'ye öne çekti!' },
+                    '0.012': { clMax: 0.92, stall: 10.0, cd0: 0.062, hd: '4.63', msg: 'DİKKAT: %10c konumundaki VG\'ler akış ayrılmasını erken tetikledi, sürüklemeyi artırdı ve verimi düşürdü.' },
+                    '0.024': { clMax: 0.88, stall: 9.5, cd0: 0.075, hd: '9.26', msg: 'DİKKAT: Kalın profillerde VG elemanlarının hücum kenarından daha uzağa yerleştirilmesi gerekir.' }
+                }
+            }
+        };
+
+        const EPPLER_DB = {
+            'clean': { clMax: 1.26, gain: '0%', stall: 17.75, cdo: 0.0475, emaks: 10.24, a0: -2.00 },
+            '10_0':  { clMax: 1.31, gain: '+%4.0', stall: 18.75, cdo: 0.0485, emaks: 10.08, a0: -3.50 },
+            '10_10': { clMax: 1.34, gain: '+%6.3', stall: 17.00, cdo: 0.0581, emaks: 9.76,  a0: -3.25 },
+            '10_20': { clMax: 1.45, gain: '+%15.0', stall: 17.00, cdo: 0.0501, emaks: 9.23, a0: -3.50 },
+            '20_0':  { clMax: 1.37, gain: '+%8.7', stall: 18.00, cdo: 0.0481, emaks: 10.68, a0: -3.25 },
+            '20_10': { clMax: 1.51, gain: '+%19.8', stall: 17.75, cdo: 0.0518, emaks: 9.68, a0: -3.50 },
+            '20_20': { clMax: 1.48, gain: '+%17.4', stall: 17.00, cdo: 0.0531, emaks: 9.86, a0: -3.25 }
+        };
+
+        // ----------------------------------------------------------------------
+        // SEKME GEÇİŞİ VE UI GÜNCELLEMELERİ
+        // ----------------------------------------------------------------------
+        function switchView(viewId, btnEl) {
+            appState.view = viewId;
+            document.querySelectorAll('.section-view').forEach(el => el.classList.remove('active'));
+            document.getElementById('view-' + viewId).classList.add('active');
+
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            if (btnEl) btnEl.classList.add('active');
+
+            resizeAllCanvases();
+        }
+
+        function setNacaProp(key, val, btn) {
+            appState.naca[key] = val;
+            btn.parentElement.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            updateNaca();
+        }
+
+        function updateNaca() {
+            const aoa = parseFloat(document.getElementById('rng-naca-aoa').value);
+            appState.naca.aoa = aoa;
+            document.getElementById('lbl-naca-aoa').textContent = aoa.toFixed(1) + '°';
+
+            const p = NACA_DB[appState.naca.profile];
+            const cfg = p.vg[appState.naca.vg];
+            const a0 = appState.naca.profile === '63-415' ? -2.2 : (appState.naca.profile === '63-430' ? -1.5 : -1.1);
+
+            let cl;
+            if (aoa <= cfg.stall) {
+                const r = (aoa - a0) / (cfg.stall - a0);
+                cl = 0.098 * (aoa - a0) * (1 - 0.12 * Math.pow(Math.max(0, r), 3));
+                if (cl > cfg.clMax) cl = cfg.clMax;
+            } else {
+                cl = Math.max(0.45, cfg.clMax - (aoa - cfg.stall) * 0.055);
+            }
+            const stalled = aoa > cfg.stall;
+            const cd = cfg.cd0 + 0.00035 * Math.pow(aoa - a0, 2) + (stalled ? 0.025 * (aoa - cfg.stall) : 0);
+
+            document.getElementById('val-naca-cl').textContent = cl.toFixed(2);
+            document.getElementById('sub-naca-clmax').textContent = 'Cl,maks: ' + cfg.clMax.toFixed(2);
+            document.getElementById('val-naca-cd').textContent = cd.toFixed(3);
+            document.getElementById('sub-naca-ld').textContent = 'Verim (Cl/Cd): ' + (cl / cd).toFixed(1);
+            document.getElementById('val-naca-stall').textContent = cfg.stall.toFixed(1) + '°';
+            document.getElementById('sub-naca-hd').textContent = appState.naca.vg === 'clean' ? 'VG Yok' : 'H/δ = ' + cfg.hd;
+
+            const stEl = document.getElementById('sub-naca-status');
+            stEl.textContent = stalled ? 'Ayrılma (Stall)' : 'Akış Yapışık';
+            stEl.style.color = stalled ? 'var(--accent-rose)' : 'var(--accent-emerald)';
+
+            const alertEl = document.getElementById('naca-alert');
+            const isThickWarning = appState.naca.profile === '63-430' && appState.naca.vg !== 'clean';
+            alertEl.className = isThickWarning ? 'insight-banner warning' : 'insight-banner';
+            alertEl.innerHTML = '<strong>USP Deneysel Sonuç:</strong> ' + cfg.msg;
+        }
+
+        function setEpplerProp(key, val, btn) {
+            appState.eppler[key] = val;
+            btn.parentElement.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const betaWrap = document.getElementById('ep-beta-wrap');
+            betaWrap.style.opacity = appState.eppler.pos === 'clean' ? '0.4' : '1';
+            betaWrap.style.pointerEvents = appState.eppler.pos === 'clean' ? 'none' : 'auto';
+            updateEppler();
+        }
+
+        function updateEppler() {
+            const aoa = parseFloat(document.getElementById('rng-ep-aoa').value);
+            appState.eppler.aoa = aoa;
+            document.getElementById('lbl-ep-aoa').textContent = aoa.toFixed(1) + '°';
+
+            const k = appState.eppler.pos === 'clean' ? 'clean' : `${appState.eppler.pos}_${appState.eppler.beta}`;
+            const d = EPPLER_DB[k];
+            const slope = (d.clMax / (d.stall - d.a0)) * 1.12;
+            let cl = aoa <= d.stall
+                ? Math.min(d.clMax, slope * (aoa - d.a0) * (1 - 0.11 * Math.pow(Math.max(0, (aoa - d.a0) / (d.stall - d.a0)), 2.5)))
+                : d.clMax - (aoa - d.stall) * 0.025;
+            const cd = d.cdo + 0.00042 * Math.pow(aoa - d.a0, 2) + (aoa > d.stall ? 0.015 * (aoa - d.stall) : 0);
+
+            document.getElementById('val-ep-cl').textContent = cl.toFixed(2);
+            document.getElementById('sub-ep-clmax').textContent = `CL,maks: ${d.clMax.toFixed(2)} (${d.gain})`;
+            document.getElementById('val-ep-eff').textContent = (cl / cd).toFixed(2);
+            document.getElementById('sub-ep-emaks').textContent = `Emaks: ${d.emaks.toFixed(2)}`;
+            document.getElementById('val-ep-a0').textContent = d.a0.toFixed(2) + '°';
+            document.getElementById('val-ep-cdo').textContent = d.cdo.toFixed(4);
+
+            const alertEl = document.getElementById('ep-alert');
+            if (k === '20_10') {
+                alertEl.innerHTML = '<strong>Maksimum Taşıma (%19,8 Artış):</strong> %20 kord konumunda 10° insidans açılı üçgen VG\'ler CL,maks değerini 1,51\'e çıkarır. Yüksek türbülanslı akışta histerezis oluşmaz.';
+            } else if (k === '20_0') {
+                alertEl.innerHTML = '<strong>Maksimum Aerodinamik Verim:</strong> %20 kord konumunda 0° yerleşim açısı temiz profil verimini (10,24) aşarak Emaks = 10,68 seviyesine ulaşır.';
+            } else if (k === 'clean') {
+                alertEl.innerHTML = '<strong>Temiz Eppler 387:</strong> Türbülanslı hücum akışında (Tu = %3,691) sınır tabakası tamamen türbülanslıdır ve laminar ayrılma baloncuğu görülmez.';
+            } else {
+                alertEl.innerHTML = `<strong>Görünür Kalınlık Artışı:</strong> Üçgen VG'ler helis girdaplar üreterek dolaşımı artırır; sıfır taşıma açısı ${d.a0.toFixed(2)}° değerine kayar.`;
+            }
+        }
+
+        function setSupersonicProp(key, val, btn) {
+            appState.supersonic[key] = val;
+            btn.parentElement.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('active-amber'));
+            btn.classList.add('active-amber');
+
+            const isThree = appState.supersonic.mode === 'three';
+            document.getElementById('val-sup-morph').textContent = isThree ? '3D Hairpin Girdaplar' : 'Simetrik Tüp Çiftleri';
+            document.getElementById('val-sup-tke').textContent = isThree ? 'Hızlı Zirve + Plato' : 'Kademeli Yavaş Artış';
+            document.getElementById('val-sup-mom').textContent = isThree ? 'Azalmış (İnce δ*)' : 'Daha Kalın Tabaka';
+            document.getElementById('lbl-sup-title').textContent = appState.supersonic.view === 'cross'
+                ? 'Z = 18h Kesit Düzlemi: Liutex Girdap Çekirdekleri ve Simetri Analizi'
+                : (isThree ? 'Düzen B (Üç-MVG): Eğik Şok Dalgası & İç İçe Geçmiş Hairpin Girdapları' : 'Düzen A (İki-MVG): Eğik Şok Dalgası & Düzenli Zıt Yönlü Girdap Çiftleri');
+
+            document.getElementById('sup-alert').innerHTML = isThree
+                ? '<strong>Üç-MVG Etkisi:</strong> 3h memba tarafındaki ek MVG\'den doğan boylamasına girdaplar, arkadaki ana MVG girdaplarıyla etkileşerek duvar yakınında üç boyutlu <em>saç tokası (hairpin)</em> girdaplarını hızlandırır ve Türbülans Kinetik Enerjisini (TKE) zirveye çıkarır.'
+                : '<strong>İki-MVG Etkisi:</strong> Yan yana yerleştirilen iki MVG düzenli ve simetrik birincil girdap çiftleri üretir. Girdaplar arasında etkileşim zayıftır ve arkalarında daha kalın bir momentum sınır tabakası oluşur.';
+        }
+
+        // ----------------------------------------------------------------------
+        // CANVAS BOYUTLANDIRMA VE ANİMASYON DÖNGÜLERİ
+        // ----------------------------------------------------------------------
+        const cvsNaca = document.getElementById('cvs-naca');
+        const cvsEppler = document.getElementById('cvs-eppler');
+        const cvsSup = document.getElementById('cvs-supersonic');
+        const cvsGame = document.getElementById('cvs-game');
+
+        function resizeAllCanvases() {
+            [cvsNaca, cvsEppler, cvsSup, cvsGame].forEach(c => {
+                if (!c || !c.parentElement) return;
+                const r = c.parentElement.getBoundingClientRect();
+                if (r.width > 0 && r.height > 0) {
+                    c.width = r.width;
+                    c.height = r.height;
+                }
+            });
+        }
+
+        function drawAirfoil(ctx, chord, t, m, hasVG, vgPos, vgShape, showEffectiveEnvelope) {
+            ctx.beginPath();
+            const n = 50;
+            for (let i = 0; i <= n; i++) {
+                const xc = i / n;
+                const yt = 5 * t * (0.2969 * Math.sqrt(xc) - 0.126 * xc - 0.3516 * xc * xc + 0.2843 * Math.pow(xc, 3) - 0.1015 * Math.pow(xc, 4));
+                const yc = m * 4 * xc * (1 - xc);
+                const x = (xc - 0.25) * chord;
+                const y = -(yc + yt) * chord;
+                i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+            }
+            for (let i = n; i >= 0; i--) {
+                const xc = i / n;
+                const yt = 5 * t * (0.2969 * Math.sqrt(xc) - 0.126 * xc - 0.3516 * xc * xc + 0.2843 * Math.pow(xc, 3) - 0.1015 * Math.pow(xc, 4));
+                const yc = m * 4 * xc * (1 - xc);
+                const x = (xc - 0.25) * chord;
+                const y = -(yc - yt) * chord;
+                ctx.lineTo(x, y);
+            }
+            ctx.closePath();
+            ctx.fillStyle = '#334155';
+            ctx.fill();
+            ctx.strokeStyle = '#cbd5e1';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+
+            if (showEffectiveEnvelope) {
+                ctx.save();
+                ctx.beginPath();
+                for (let i = 4; i <= n; i++) {
+                    const xc = i / n;
+                    const yt = 5 * (t * 1.35) * (0.2969 * Math.sqrt(xc) - 0.126 * xc - 0.3516 * xc * xc + 0.2843 * Math.pow(xc, 3) - 0.1015 * Math.pow(xc, 4));
+                    const yc = (m * 1.45) * 4 * xc * (1 - xc);
+                    const x = (xc - 0.25) * chord;
+                    const y = -(yc + yt) * chord;
+                    i === 4 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+                }
+                ctx.setLineDash([5, 5]);
+                ctx.strokeStyle = '#818cf8';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+                ctx.restore();
+            }
+
+            if (hasVG) {
+                const xc = vgPos;
+                const yt = 5 * t * (0.2969 * Math.sqrt(xc) - 0.126 * xc - 0.3516 * xc * xc + 0.2843 * Math.pow(xc, 3) - 0.1015 * Math.pow(xc, 4));
+                const yc = m * 4 * xc * (1 - xc);
+                const vx = (xc - 0.25) * chord;
+                const vy = -(yc + yt) * chord;
+
+                ctx.fillStyle = '#fbbf24';
+                ctx.beginPath();
+                if (vgShape === 'triangle') {
+                    ctx.moveTo(vx - 7, vy);
+                    ctx.lineTo(vx + 9, vy);
+                    ctx.lineTo(vx + 9, vy - 11);
+                } else {
+                    ctx.rect(vx - 4, vy - 10, 9, 10);
+                }
+                ctx.fill();
+            }
+        }
+
+        let tick = 0;
+
+        function renderNaca() {
+            if (appState.view !== 'naca') return;
+            const ctx = cvsNaca.getContext('2d');
+            const w = cvsNaca.width, h = cvsNaca.height;
+            ctx.clearRect(0, 0, w, h);
+
+            const p = NACA_DB[appState.naca.profile];
+            const cfg = p.vg[appState.naca.vg];
+            const stalled = appState.naca.aoa > cfg.stall;
+            const hasVG = appState.naca.vg !== 'clean';
+            const cx = w * 0.42, cy = h * 0.56, chord = Math.min(w * 0.48, 320);
+
+            // Akım çizgileri
+            for (let row = 0; row < 12; row++) {
+                const baseY = h * 0.14 + row * (h * 0.065);
+                ctx.beginPath();
+                let isWake = false;
+                for (let x = 0; x <= w; x += 10) {
+                    const dx = (x - cx) / chord;
+                    const dy = (baseY - cy) / chord;
+                    let py = baseY;
+                    if (dx > -0.35 && dx < 0.9 && Math.abs(dy) < 0.45) {
+                        const bump = Math.exp(-Math.pow((dx - 0.1) * 2.1, 2)) * Math.exp(-Math.pow(dy * 3.0, 2));
+                        if (dy < 0) {
+                            py -= bump * chord * (0.14 + appState.naca.aoa * 0.008);
+                            if (stalled && dx > 0.05 && dy > -0.24) {
+                                py -= Math.sin(x * 0.06 - tick * 6 + row) * 16 * (dx + 0.2);
+                                isWake = true;
+                            }
+                        } else {
+                            py += bump * chord * 0.05;
+                        }
+                    }
+                    x === 0 ? ctx.moveTo(x, py) : ctx.lineTo(x, py);
+                }
+                ctx.strokeStyle = isWake ? 'rgba(251, 113, 133, 0.7)' : 'rgba(56, 189, 248, 0.45)';
+                ctx.lineWidth = 1.8;
+                ctx.stroke();
+            }
+
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.rotate((-appState.naca.aoa * Math.PI) / 180);
+            drawAirfoil(ctx, chord, p.t, p.m, hasVG, 0.10, 'rect', false);
+
+            // Zıt yönlü helisel girdap sarmalı (VG aktifse)
+            if (hasVG) {
+                const sx = -0.15 * chord + 8;
+                const ex = 0.78 * chord;
+                ctx.beginPath();
+                for (let vx = sx; vx <= ex; vx += 4) {
+                    const prog = (vx - sx) / (ex - sx);
+                    const vy = -p.t * chord * 0.95 * (1 - prog * 0.55) + Math.sin(vx * 0.14 - tick * 9) * (4 + prog * 9);
+                    vx === sx ? ctx.moveTo(vx, vy) : ctx.lineTo(vx, vy);
+                }
+                ctx.strokeStyle = '#fbbf24';
+                ctx.lineWidth = 2.2;
+                ctx.stroke();
+            }
+            ctx.restore();
+        }
+
+        function renderEppler() {
+            if (appState.view !== 'eppler') return;
+            const ctx = cvsEppler.getContext('2d');
+            const w = cvsEppler.width, h = cvsEppler.height;
+            ctx.clearRect(0, 0, w, h);
+
+            const hasVG = appState.eppler.pos !== 'clean';
+            const vgPos = appState.eppler.pos === '10' ? 0.10 : 0.20;
+            const cx = w * 0.42, cy = h * 0.56, chord = Math.min(w * 0.48, 320);
+
+            for (let row = 0; row < 12; row++) {
+                const baseY = h * 0.14 + row * (h * 0.065);
+                ctx.beginPath();
+                for (let x = 0; x <= w; x += 10) {
+                    const turb = Math.sin(x * 0.03 - tick * 5 + row) * 3;
+                    const dx = (x - cx) / chord;
+                    const dy = (baseY - cy) / chord;
+                    let defl = 0;
+                    if (dx > -0.35 && dx < 0.9 && Math.abs(dy) < 0.45) {
+                        const boost = hasVG ? 1.3 : 1.0;
+                        defl = -Math.exp(-Math.pow((dx - 0.1) * 2.1, 2)) * Math.exp(-Math.pow(dy * 3.0, 2)) * chord * 0.15 * boost;
+                    }
+                    const py = baseY + turb + defl;
+                    x === 0 ? ctx.moveTo(x, py) : ctx.lineTo(x, py);
+                }
+                ctx.strokeStyle = 'rgba(129, 140, 248, 0.45)';
+                ctx.lineWidth = 1.8;
+                ctx.stroke();
+            }
+
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.rotate((-appState.eppler.aoa * Math.PI) / 180);
+            drawAirfoil(ctx, chord, 0.11, 0.032, hasVG, vgPos, 'triangle', hasVG);
+
+            if (hasVG) {
+                const sx = (vgPos - 0.25) * chord + 10;
+                const ex = 0.78 * chord;
+                ctx.beginPath();
+                for (let vx = sx; vx <= ex; vx += 4) {
+                    const prog = (vx - sx) / (ex - sx);
+                    const vy = -chord * 0.08 * (1 - prog * 0.5) + Math.sin(vx * 0.15 - tick * 10) * (5 + prog * 10);
+                    vx === sx ? ctx.moveTo(vx, vy) : ctx.lineTo(vx, vy);
+                }
+                ctx.strokeStyle = '#34d399';
+                ctx.lineWidth = 2.2;
+                ctx.stroke();
+            }
+            ctx.restore();
+        }
+
+        function renderSupersonic() {
+            if (appState.view !== 'supersonic') return;
+            const ctx = cvsSup.getContext('2d');
+            const w = cvsSup.width, h = cvsSup.height;
+            ctx.clearRect(0, 0, w, h);
+
+            const isThree = appState.supersonic.mode === 'three';
+            const wallY = h * 0.82;
+
+            // Düz Duvar Tabanı
+            ctx.fillStyle = '#1e293b';
+            ctx.fillRect(0, wallY, w, h - wallY);
+            ctx.strokeStyle = '#64748b';
+            ctx.beginPath(); ctx.moveTo(0, wallY); ctx.lineTo(w, wallY); ctx.stroke();
+
+            if (appState.supersonic.view === 'side') {
+                // Eğik Şok Dalgası (Oblique Shock Wave)
+                const grad = ctx.createLinearGradient(0, 0, w * 0.5, wallY);
+                grad.addColorStop(0, 'rgba(244, 63, 94, 0.35)');
+                grad.addColorStop(0.5, 'rgba(251, 191, 36, 0.2)');
+                grad.addColorStop(1, 'rgba(56, 189, 248, 0.05)');
+                ctx.fillStyle = grad;
+                ctx.beginPath();
+                ctx.moveTo(0, 0);
+                ctx.lineTo(w * 0.45, 0);
+                ctx.lineTo(w * 0.12, wallY);
+                ctx.lineTo(0, wallY);
+                ctx.closePath();
+                ctx.fill();
+
+                ctx.strokeStyle = '#fbbf24';
+                ctx.lineWidth = 2.5;
+                ctx.beginPath();
+                ctx.moveTo(w * 0.12, wallY);
+                ctx.lineTo(w * 0.45, 0);
+                ctx.stroke();
+
+                ctx.fillStyle = '#fef08a';
+                ctx.font = '11px monospace';
+                ctx.fillText('Eğik Şok Dalgası (Mach 2.5)', w * 0.26, 42);
+
+                // MVG Elemanları
+                const drawRamp = (rx, label) => {
+                    ctx.fillStyle = '#94a3b8';
+                    ctx.beginPath();
+                    ctx.moveTo(rx - 22, wallY);
+                    ctx.lineTo(rx + 14, wallY);
+                    ctx.lineTo(rx + 6, wallY - 18);
+                    ctx.closePath();
+                    ctx.fill();
+                    ctx.fillStyle = '#cbd5e1';
+                    ctx.fillText(label, rx - 24, wallY + 16);
+                };
+
+                if (isThree) {
+                    drawRamp(w * 0.32, 'Memba MVG (3h)');
+                    drawRamp(w * 0.54, 'Ana MVG Çifti');
+                    // Hairpin girdap halkaları
+                    for (let i = 0; i < 6; i++) {
+                        const hx = w * 0.36 + ((i * 75 + tick * 65) % (w * 0.6));
+                        const hy = wallY - 26 - Math.sin(hx * 0.03) * 22;
+                        ctx.strokeStyle = i % 2 === 0 ? '#38bdf8' : '#fbbf24';
+                        ctx.lineWidth = 2.2;
+                        ctx.beginPath();
+                        ctx.arc(hx, hy, 16, Math.PI * 0.9, Math.PI * 2.1);
+                        ctx.stroke();
+                    }
+                } else {
+                    drawRamp(w * 0.42, 'Simetrik İki-MVG');
+                    // Düzenli girdap tüpü
+                    ctx.strokeStyle = '#38bdf8';
+                    ctx.lineWidth = 2.2;
+                    ctx.beginPath();
+                    for (let x = w * 0.44; x < w * 0.95; x += 6) {
+                        const y = wallY - 22 + Math.sin(x * 0.08 - tick * 8) * 7;
+                        x === w * 0.44 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+                    }
+                    ctx.stroke();
+                }
+            } else {
+                // Z = 18h Kesit Düzlemi
+                const drawCore = (cx, cy, rx, ry, dir, col) => {
+                    ctx.save();
+                    ctx.translate(cx, cy);
+                    ctx.rotate(tick * 3 * dir);
+                    ctx.strokeStyle = col;
+                    ctx.lineWidth = 2.2;
+                    for (let r = 1; r <= 3; r++) {
+                        ctx.beginPath();
+                        ctx.ellipse(0, 0, rx * (r / 3), ry * (r / 3), 0, 0, Math.PI * 1.7);
+                        ctx.stroke();
+                    }
+                    ctx.restore();
+                };
+
+                if (isThree) {
+                    drawCore(w * 0.40, wallY - 52, 26, 40, 1, '#38bdf8');
+                    drawCore(w * 0.60, wallY - 52, 26, 40, -1, '#38bdf8');
+                    drawCore(w * 0.50, wallY - 92, 22, 22, 1, '#fbbf24');
+                    ctx.fillStyle = '#fde68a';
+                    ctx.font = '12px monospace';
+                    ctx.fillText('Z = 18h Kesiti: Merkeze Eğilmiş Girdaplar + Üstte Hairpin Başı', 20, 28);
+                } else {
+                    drawCore(w * 0.30, wallY - 45, 30, 30, 1, '#38bdf8');
+                    drawCore(w * 0.37, wallY - 45, 30, 30, -1, '#818cf8');
+                    drawCore(w * 0.63, wallY - 45, 30, 30, 1, '#38bdf8');
+                    drawCore(w * 0.70, wallY - 45, 30, 30, -1, '#818cf8');
+                    ctx.fillStyle = '#94a3b8';
+                    ctx.font = '12px monospace';
+                    ctx.fillText('Z = 18h Kesiti: Simetrik ve Bağımsız Birincil Girdap Çiftleri', 20, 28);
+                }
+            }
+        }
+
+        // ----------------------------------------------------------------------
+        // ÇEVRİMDIŞI MİNİ OYUN MOTORU (HARİCİ KÜTÜPHANE & VERİ ERİŞİMİ YOK)
+        // ----------------------------------------------------------------------
+        const game = {
+            running: false,
+            score: 0,
+            best: 0,
+            energy: 100,
+            vgActive: false,
+            vgTimer: 0,
+            y: 180,
+            targetY: 180,
+            obs: [],
+            rings: [],
+            frame: 0
+        };
+
+        function startMiniGame() {
+            game.running = true;
+            game.score = 0;
+            game.energy = 100;
+            game.vgActive = false;
+            game.vgTimer = 0;
+            game.y = cvsGame.height * 0.5;
+            game.targetY = game.y;
+            game.obs = [];
+            game.rings = [];
+            game.frame = 0;
+            document.getElementById('game-regime').textContent = 'Aktif Uçuş';
+            document.getElementById('game-regime').style.color = 'var(--accent-emerald)';
+        }
+
+        function triggerMiniGameVG() {
+            if (!game.running) return;
+            if (!game.vgActive && game.energy >= 35) {
+                game.vgActive = true;
+                game.vgTimer = 140;
+                game.energy -= 35;
+            }
+        }
+
+        function handleGamePointer(clientY) {
+            if (!game.running) return;
+            const r = cvsGame.getBoundingClientRect();
+            game.targetY = Math.max(25, Math.min(cvsGame.height - 25, clientY - r.top));
+        }
+
+        cvsGame.addEventListener('mousemove', e => handleGamePointer(e.clientY));
+        cvsGame.addEventListener('touchmove', e => {
+            if (e.touches.length > 0) handleGamePointer(e.touches[0].clientY);
+        }, { passive: true });
+        cvsGame.addEventListener('touchstart', e => {
+            if (e.touches.length > 0) handleGamePointer(e.touches[0].clientY);
+        }, { passive: true });
+
+        window.addEventListener('keydown', e => {
+            if (appState.view !== 'game') return;
+            if (e.key === 'ArrowUp') game.targetY = Math.max(25, game.targetY - 40);
+            if (e.key === 'ArrowDown') game.targetY = Math.min(cvsGame.height - 25, game.targetY + 40);
+            if (e.key === ' ') { e.preventDefault(); triggerMiniGameVG(); }
+        });
+
+        function renderMiniGame() {
+            if (appState.view !== 'game') return;
+            const ctx = cvsGame.getContext('2d');
+            const w = cvsGame.width, h = cvsGame.height;
+            ctx.clearRect(0, 0, w, h);
+
+            // Arka plan akış çizgileri
+            ctx.strokeStyle = 'rgba(56, 189, 248, 0.12)';
+            for (let i = 0; i < 8; i++) {
+                const ly = (h / 8) * i + 20;
+                ctx.beginPath(); ctx.moveTo(0, ly); ctx.lineTo(w, ly); ctx.stroke();
+            }
+
+            const px = Math.min(100, w * 0.2);
+
+            if (game.running) {
+                game.frame++;
+                game.y += (game.targetY - game.y) * 0.15;
+
+                if (game.vgActive) {
+                    game.vgTimer--;
+                    if (game.vgTimer <= 0) game.vgActive = false;
+                } else {
+                    game.energy = Math.min(100, game.energy + 0.08);
+                }
+
+                if (game.frame % 75 === 0) {
+                    const oh = 55 + Math.random() * 50;
+                    game.obs.push({ x: w + 20, y: 20 + Math.random() * (h - oh - 40), w: 22, h: oh });
+                }
+                if (game.frame % 55 === 25) {
+                    game.rings.push({ x: w + 20, y: 35 + Math.random() * (h - 70), r: 14 });
+                }
+
+                // Engeller
+                for (let i = game.obs.length - 1; i >= 0; i--) {
+                    const o = game.obs[i];
+                    o.x -= 4.5;
+                    const hit = px + 18 > o.x && px - 18 < o.x + o.w && game.y + 12 > o.y && game.y - 12 < o.y + o.h;
+                    if (hit) {
+                        if (game.vgActive) {
+                            game.score += 50;
+                            game.obs.splice(i, 1);
+                            continue;
+                        } else {
+                            game.running = false;
+                            if (game.score > game.best) game.best = game.score;
+                            document.getElementById('game-best').textContent = game.best;
+                            document.getElementById('game-regime').textContent = 'Stall Oldu!';
+                            document.getElementById('game-regime').style.color = 'var(--accent-rose)';
+                        }
+                    }
+                    if (o.x + o.w < 0) {
+                        game.score += 10;
+                        game.obs.splice(i, 1);
+                    }
+                }
+
+                // Enerji Halkaları
+                for (let i = game.rings.length - 1; i >= 0; i--) {
+                    const r = game.rings[i];
+                    r.x -= 4.2;
+                    if (Math.hypot(px - r.x, game.y - r.y) < 30) {
+                        game.score += 25;
+                        game.energy = Math.min(100, game.energy + 20);
+                        game.rings.splice(i, 1);
+                        continue;
+                    }
+                    if (r.x < -20) game.rings.splice(i, 1);
+                }
+
+                document.getElementById('game-score').textContent = game.score;
+                document.getElementById('game-energy').textContent = '%' + Math.round(game.energy);
+                document.getElementById('btn-game-vg').disabled = game.energy < 35 && !game.vgActive;
+            }
+
+            // Çizimler
+            game.rings.forEach(r => {
+                ctx.strokeStyle = '#34d399';
+                ctx.lineWidth = 2.5;
+                ctx.beginPath(); ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2); ctx.stroke();
+                ctx.fillStyle = '#a7f3d0';
+                ctx.font = 'bold 10px monospace';
+                ctx.fillText('Cl+', r.x - 9, r.y + 3);
+            });
+
+            game.obs.forEach(o => {
+                ctx.fillStyle = 'rgba(244, 63, 94, 0.85)';
+                ctx.fillRect(o.x, o.y, o.w, o.h);
+                ctx.strokeStyle = '#fecdd3';
+                ctx.strokeRect(o.x, o.y, o.w, o.h);
+            });
+
+            // Oyuncu Kanat Profili
+            ctx.save();
+            ctx.translate(px, game.y);
+            if (game.vgActive) {
+                ctx.strokeStyle = '#fbbf24';
+                ctx.lineWidth = 2.5;
+                ctx.setLineDash([6, 4]);
+                ctx.beginPath(); ctx.arc(0, 0, 30, 0, Math.PI * 2); ctx.stroke();
+                ctx.setLineDash([]);
+            }
+            ctx.fillStyle = '#38bdf8';
+            ctx.beginPath();
+            ctx.moveTo(24, 0);
+            ctx.bezierCurveTo(10, -14, -10, -12, -24, 0);
+            ctx.bezierCurveTo(-10, 7, 10, 8, 24, 0);
+            ctx.fill();
+            ctx.fillStyle = '#fbbf24';
+            ctx.fillRect(4, -11, 5, 5);
+            ctx.restore();
+
+            if (!game.running) {
+                ctx.fillStyle = 'rgba(7, 13, 25, 0.72)';
+                ctx.fillRect(0, 0, w, h);
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 18px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('Başlamak için "Uçuşu Başlat / Yenile" butonuna tıklayın', w / 2, h / 2);
+                ctx.textAlign = 'left';
+            }
+        }
+
+        function mainLoop() {
+            tick += 0.02;
+            renderNaca();
+            renderEppler();
+            renderSupersonic();
+            renderMiniGame();
+            requestAnimationFrame(mainLoop);
+        }
+
+        // ----------------------------------------------------------------------
+        // TEK DOSYA HTML İNDİRME FONKSİYONU
+        // ----------------------------------------------------------------------
+        function downloadOfflineHTML() {
+            const fullHTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            const blob = new Blob([fullHTML], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Girdap_Olusturucular_Aerodinamik_Portal.html';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        }
+
+        window.addEventListener('resize', resizeAllCanvases);
+        window.onload = function () {
+            resizeAllCanvases();
+            updateNaca();
+            updateEppler();
+            mainLoop();
+        };
+    </script>
+
+</body></html>
